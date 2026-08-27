@@ -1,0 +1,9 @@
+.git
+.github
+.gomark-authoring
+*.db
+*.db-shm
+*.db-wal
+coverage.out
+tmp
+pasture-ops
