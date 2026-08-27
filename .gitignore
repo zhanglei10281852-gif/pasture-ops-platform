@@ -1,0 +1,7 @@
+pasture-ops
+*.db
+*.db-shm
+*.db-wal
+.env
+coverage.out
+tmp/
